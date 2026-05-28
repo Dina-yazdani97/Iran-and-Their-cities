@@ -5,11 +5,7 @@ This repository, I show you how to create a map for Iran and major cities with R
 
 🧰 Tools & Libraries This project uses the following R packages:
 
-library(giscoR)
-library(terra)
-library(sf)
-library(tidyverse)
-library(tidyterra)
-library(extrafont)
-library(geodata)
+library(sf)\
+library(ggplot2)\
+library(RColorBrewer)\
 library(extrafont)
